@@ -2,7 +2,7 @@
 
 **Print a different QR card for every copy of a zine, game or album.** One A4 or US Letter sheet holds ten inserts. Use the links you've already issued. There's no account, remote URL checker or upload step.
 
-[Open the tool](https://keyfold-press.pages.dev/)　·　[日本語版を使う](https://keyfold-press.pages.dev/ja/)　·　[Sample sheet](examples/sample-A4.pdf)
+[Open the tool](https://keyfold-press.pages.dev/)　·　[日本語版を使う](https://keyfold-press.pages.dev/ja/)　·　[20-second demo](https://keyfold-press.pages.dev/demo/)　·　[Sample sheet](examples/sample-A4.pdf)
 
 ![A download card with a mountain illustration, a fallback URL and a QR code](sample.png)
 
@@ -23,6 +23,12 @@
 HTTPS URLs can be up to 120 ASCII characters. Codes accept 1 to 32 printable ASCII characters without spaces. Blank lines and spaces around each entry are ignored. This tool checks for duplicate entries in a sheet. It does not issue keys, check whether they have been claimed, or follow redirects. Stick to one URL format per project.
 
 **Don't share live keys in screenshots, bug reports or public repositories.** The history file contains hashes, but short codes may still be guessed. The sample links here point to example.com and grant no access.
+
+## Putting a code in each cassette or record
+
+Say you exported 100 codes. The first 40 went out with a mail order and you have 25 tapes to pack for a gig. Keep the export in its original order and set aside entries **41–65**. With a single header row, that means spreadsheet rows **42–66**. Copy the codes from just that column. You need three sheets, with five cards on the last one. Check the range against your own distribution log first.
+
+The [Bandcamp run calculator](https://keyfold-press.pages.dev/bandcamp/) does the arithmetic without seeing your list. For a first proof, choose **One URL + codes**, use your redemption page and test with dummy codes. Check that the QR opens the right page and that the serial is legible.
 
 ## 同人誌・ゲーム・音源のDLカードを作る
 
